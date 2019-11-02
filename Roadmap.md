@@ -7,4 +7,4 @@
 Across all these, two key milestones come to mind:
 
 * the simplest playable prototype that supports a handful of locations and a handful of objects you must interact with
-* a fully playable demo with maybe an hour of gameplay—potentially with the feeling its the start of a larger game
+* a fully playable demo with maybe an hour of gameplay—potentially with the feeling it's the start of a larger game
